@@ -436,7 +436,7 @@ html[dir="rtl"] .org-tile { text-align: right; }
         <div class="step-num">Adım 02</div>
         <div class="step-icon"><img src="/assets/images/steps/anonymisierung.webp" alt="" loading="lazy"></div>
         <h3>Otomatik anonimleştirme</h3>
-        <p>Emeklilik sigortası numaraları, IBAN'lar ve telefon numaraları her aktarımdan önce otomatik olarak değiştirilir — cihazınızdan yalnızca anonimleştirilmiş metin çıkar.</p>
+        <p>Emeklilik sigortası numaraları, IBAN'lar ve telefon numaraları her aktarımdan önce otomatik olarak değiştirilir. Adlar ve diğer bilgiler metinde kalabilir. İşlenen metin daha sonra Cloudflare üzerinden yapay zeka ortağımız Anthropic'e gönderilir.</p>
       </div>
       <div class="step">
         <div class="step-num">Adım 03</div>
@@ -542,8 +542,8 @@ html[dir="rtl"] .org-tile { text-align: right; }
         <p class="section-sub">BriefAI, en baştan gizlilik odaklı olarak tasarlandı. Hesap yok, izleme yok, veri saklama yok.</p>
         <div class="privacy-points">
           <div class="privacy-point"><div class="privacy-check">✓</div><div><h5>Yerel metin tanıma (OCR)</h5><p>Fotoğraflar cihazınızda işlenir. Hiçbir görsel telefonunuzdan çıkmaz.</p></div></div>
-          <div class="privacy-point"><div class="privacy-check">✓</div><div><h5>Otomatik anonimleştirme</h5><p>Emeklilik sigortası, IBAN ve telefon numaraları, metin aktarılmadan önce cihazda gizlenir.</p></div></div>
-          <div class="privacy-point"><div class="privacy-check">✓</div><div><h5>Veri saklama yok</h5><p>Mektup içerikleri sunucularda asla saklanmaz. Analizlerinizi yalnızca siz görürsünüz.</p></div></div>
+          <div class="privacy-point"><div class="privacy-check">✓</div><div><h5>Otomatik anonimleştirme</h5><p>Emeklilik sigortası, IBAN ve telefon numaraları, metin aktarılmadan önce cihazda gizlenir. Adlar ve diğer bilgiler metinde kalabilir.</p></div></div>
+          <div class="privacy-point"><div class="privacy-check">✓</div><div><h5>Veri saklama yok</h5><p>BriefAI, mektup içeriklerini kendi sunucularında saklamaz ve herhangi bir takip yapmaz. Yapay zeka ortağımız Anthropic, kendi politikasına göre istekleri en fazla 30 gün içinde siler.</p></div></div>
           <div class="privacy-point"><div class="privacy-check">✓</div><div><h5>GDPR ve İsviçre Veri Koruma Yasası'na (DSG) uyumlu</h5><p>AB GDPR'si ve İsviçre Veri Koruma Yasası ile tamamen uyumludur.</p></div></div>
         </div>
       </div>
@@ -554,7 +554,7 @@ html[dir="rtl"] .org-tile { text-align: right; }
           <div class="flow-step"><div class="flow-icon"><img src="/assets/images/flow/ocr.webp" alt="" loading="lazy"></div><div class="flow-text"><h6>Metin tanıma (OCR)</h6><p>ML Kit cihazda çalışır</p></div><span class="flow-badge badge-local">Yerel</span></div>
           <div class="flow-step"><div class="flow-icon"><img src="/assets/images/flow/anonymisierung.webp" alt="" loading="lazy"></div><div class="flow-text"><h6>Anonimleştirme</h6><p>Emeklilik sigortası, IBAN, telefon gizlenir</p></div><span class="flow-badge badge-local">Yerel</span></div>
           <div class="flow-step"><div class="flow-icon"><img src="/assets/images/flow/ki.webp" alt="" loading="lazy"></div><div class="flow-text"><h6>Anonimleştirilmiş metin → Yapay Zeka</h6><p>Cloudflare üzerinden şifrelenir</p></div><span class="flow-badge badge-enc">Şifreli</span></div>
-          <div class="flow-step"><div class="flow-icon"><img src="/assets/images/flow/keine-speicherung.webp" alt="" loading="lazy"></div><div class="flow-text"><h6>Saklama yok</h6><p>Günlük tutma yok, izleme yok</p></div><span class="flow-badge badge-no">Asla</span></div>
+          <div class="flow-step"><div class="flow-icon"><img src="/assets/images/flow/keine-speicherung.webp" alt="" loading="lazy"></div><div class="flow-text"><h6>Saklama yok</h6><p>Bizde günlük tutma yok. Anthropic: en fazla 30 gün.</p></div><span class="flow-badge badge-no">Asla</span></div>
         </div>
       </div>
     </div>

@@ -436,7 +436,7 @@ html[dir="rtl"] .org-tile { text-align: right; }
         <div class="step-num">Passo 02</div>
         <div class="step-icon"><img src="/assets/images/steps/anonymisierung.webp" alt="" loading="lazy"></div>
         <h3>Anonimizzazione automatica</h3>
-        <p>I numeri AVS, IBAN e di telefono vengono sostituiti automaticamente prima di qualsiasi trasmissione — solo testo anonimizzato lascia il tuo dispositivo.</p>
+        <p>I numeri AVS, IBAN e di telefono vengono sostituiti automaticamente prima di qualsiasi trasmissione. Nomi e altri dati possono rimanere nel testo. Il testo elaborato viene poi trasmesso tramite Cloudflare al nostro partner IA, Anthropic.</p>
       </div>
       <div class="step">
         <div class="step-num">Passo 03</div>
@@ -542,8 +542,8 @@ html[dir="rtl"] .org-tile { text-align: right; }
         <p class="section-sub">BriefAI è stato progettato fin dall'inizio nel rispetto della privacy. Nessun account, nessun tracciamento, nessuna memorizzazione dei dati.</p>
         <div class="privacy-points">
           <div class="privacy-point"><div class="privacy-check">✓</div><div><h5>Riconoscimento del testo in locale (OCR)</h5><p>Le foto vengono elaborate sul tuo dispositivo. Nessuna immagine lascia il tuo telefono.</p></div></div>
-          <div class="privacy-point"><div class="privacy-check">✓</div><div><h5>Anonimizzazione automatica</h5><p>I numeri AVS, IBAN e di telefono vengono mascherati in locale prima della trasmissione del testo.</p></div></div>
-          <div class="privacy-point"><div class="privacy-check">✓</div><div><h5>Nessuna memorizzazione dei dati</h5><p>Il contenuto delle lettere non viene mai memorizzato sui server. Solo tu vedi le tue analisi.</p></div></div>
+          <div class="privacy-point"><div class="privacy-check">✓</div><div><h5>Anonimizzazione automatica</h5><p>I numeri AVS, IBAN e di telefono vengono mascherati in locale prima della trasmissione del testo. Nomi e altri dati possono rimanere nel testo.</p></div></div>
+          <div class="privacy-point"><div class="privacy-check">✓</div><div><h5>Nessuna memorizzazione dei dati</h5><p>BriefAI non memorizza il contenuto delle lettere sui propri server e non effettua alcun tracciamento. Il nostro partner IA Anthropic elimina le richieste al più tardi dopo 30 giorni, secondo la propria policy.</p></div></div>
           <div class="privacy-point"><div class="privacy-check">✓</div><div><h5>Conforme a GDPR e LPD svizzera</h5><p>Pienamente conforme al GDPR europeo e alla legge svizzera sulla protezione dei dati.</p></div></div>
         </div>
       </div>
@@ -554,7 +554,7 @@ html[dir="rtl"] .org-tile { text-align: right; }
           <div class="flow-step"><div class="flow-icon"><img src="/assets/images/flow/ocr.webp" alt="" loading="lazy"></div><div class="flow-text"><h6>Riconoscimento testo (OCR)</h6><p>ML Kit funziona sul dispositivo</p></div><span class="flow-badge badge-local">Locale</span></div>
           <div class="flow-step"><div class="flow-icon"><img src="/assets/images/flow/anonymisierung.webp" alt="" loading="lazy"></div><div class="flow-text"><h6>Anonimizzazione</h6><p>AVS, IBAN, telefono mascherati</p></div><span class="flow-badge badge-local">Locale</span></div>
           <div class="flow-step"><div class="flow-icon"><img src="/assets/images/flow/ki.webp" alt="" loading="lazy"></div><div class="flow-text"><h6>Testo anonimizzato → IA</h6><p>Crittografato tramite Cloudflare</p></div><span class="flow-badge badge-enc">Crittografato</span></div>
-          <div class="flow-step"><div class="flow-icon"><img src="/assets/images/flow/keine-speicherung.webp" alt="" loading="lazy"></div><div class="flow-text"><h6>Nessuna memorizzazione</h6><p>Nessun log, nessun tracciamento</p></div><span class="flow-badge badge-no">Mai</span></div>
+          <div class="flow-step"><div class="flow-icon"><img src="/assets/images/flow/keine-speicherung.webp" alt="" loading="lazy"></div><div class="flow-text"><h6>Nessuna memorizzazione</h6><p>Nessun log da noi. Anthropic: max. 30 giorni.</p></div><span class="flow-badge badge-no">Mai</span></div>
         </div>
       </div>
     </div>

@@ -18,10 +18,17 @@
 // "Neu auf Google Play" (bzw. die uebersetzte Entsprechung) statt "Bald",
 // und das Warteliste-Formular wird entfernt. Nichts davon muss sonst
 // irgendwo im Code geaendert werden.
-const LAUNCHED = false;
+const LAUNCHED = true;
 
 const WAITLIST_ENDPOINT = "https://waitlist.briefai.ch/subscribe";
 const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.briefai.app";
+
+// category-section.js lauft als eigenes <script> (anderer Scope) und muss
+// denselben Zustand kennen, um ihren eigenen Warteliste-Rest-CTA (fuer
+// Kategorien ohne eigene Ratgeberseite, z.B. Schule/Gericht) ebenfalls
+// umzuschalten statt auf ein nach dem Launch entferntes #waitlist zu zeigen.
+window.BRIEFAI_LAUNCHED = LAUNCHED;
+window.BRIEFAI_PLAY_STORE_URL = PLAY_STORE_URL;
 
 function wendeLaunchStatusAn() {
   // WICHTIG: Das HTML selbst steht standardmaessig schon auf "noch nicht

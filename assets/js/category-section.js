@@ -21,13 +21,13 @@
 // - Die fiktiven Beispielbriefe existieren bewusst nur auf de/en.
 
 const CATEGORY_I18N = {
-  de: { "tag.example": "Beispiel — frei erfunden", "cta.learnMore": "Mehr erfahren", "cta.waitlist": "Zur Warteliste", "voice.unavailable": "nicht verfügbar auf diesem Gerät", "note.comingSoon": "Eine ausführliche Erklärung für diese Kategorie bereiten wir gerade vor.", "modal.close": "Schliessen" },
-  en: { "tag.example": "Example — fictional", "cta.learnMore": "Learn more", "cta.waitlist": "Join the waitlist", "voice.unavailable": "not available on this device", "note.comingSoon": "We're still preparing a detailed explanation for this category.", "modal.close": "Close" },
-  fr: { "tag.example": "Exemple — fictif", "cta.learnMore": "En savoir plus", "cta.waitlist": "Rejoindre la liste d'attente", "voice.unavailable": "non disponible sur cet appareil", "note.comingSoon": "Nous préparons actuellement une explication détaillée pour cette catégorie.", "modal.close": "Fermer" },
-  it: { "tag.example": "Esempio — fittizio", "cta.learnMore": "Scopri di più", "cta.waitlist": "Iscriviti alla lista d'attesa", "voice.unavailable": "non disponibile su questo dispositivo", "note.comingSoon": "Stiamo preparando una spiegazione dettagliata per questa categoria.", "modal.close": "Chiudi" },
-  ar: { "tag.example": "مثال — خيالي", "cta.learnMore": "اعرف المزيد", "cta.waitlist": "انضم إلى قائمة الانتظار", "voice.unavailable": "غير متوفر على هذا الجهاز", "note.comingSoon": "نحن نُعدّ حاليًا شرحًا مفصلاً لهذه الفئة.", "modal.close": "إغلاق" },
-  tr: { "tag.example": "Örnek — kurgusal", "cta.learnMore": "Daha fazla bilgi", "cta.waitlist": "Bekleme listesine katıl", "voice.unavailable": "bu cihazda kullanılamıyor", "note.comingSoon": "Bu kategori için ayrıntılı bir açıklama hazırlıyoruz.", "modal.close": "Kapat" },
-  sq: { "tag.example": "Shembull — fiktiv", "cta.learnMore": "Mëso më shumë", "cta.waitlist": "Bashkohu me listën e pritjes", "voice.unavailable": "nuk ofrohet në këtë pajisje", "note.comingSoon": "Jemi duke përgatitur një shpjegim të detajuar për këtë kategori.", "modal.close": "Mbyll" },
+  de: { "tag.example": "Beispiel — frei erfunden", "cta.learnMore": "Mehr erfahren", "cta.waitlist": "Zur Warteliste", "cta.install": "App installieren", "voice.unavailable": "nicht verfügbar auf diesem Gerät", "note.comingSoon": "Eine ausführliche Erklärung für diese Kategorie bereiten wir gerade vor.", "modal.close": "Schliessen" },
+  en: { "tag.example": "Example — fictional", "cta.learnMore": "Learn more", "cta.waitlist": "Join the waitlist", "cta.install": "Install the app", "voice.unavailable": "not available on this device", "note.comingSoon": "We're still preparing a detailed explanation for this category.", "modal.close": "Close" },
+  fr: { "tag.example": "Exemple — fictif", "cta.learnMore": "En savoir plus", "cta.waitlist": "Rejoindre la liste d'attente", "cta.install": "Installer l'application", "voice.unavailable": "non disponible sur cet appareil", "note.comingSoon": "Nous préparons actuellement une explication détaillée pour cette catégorie.", "modal.close": "Fermer" },
+  it: { "tag.example": "Esempio — fittizio", "cta.learnMore": "Scopri di più", "cta.waitlist": "Iscriviti alla lista d'attesa", "cta.install": "Installa l'app", "voice.unavailable": "non disponibile su questo dispositivo", "note.comingSoon": "Stiamo preparando una spiegazione dettagliata per questa categoria.", "modal.close": "Chiudi" },
+  ar: { "tag.example": "مثال — خيالي", "cta.learnMore": "اعرف المزيد", "cta.waitlist": "انضم إلى قائمة الانتظار", "cta.install": "تثبيت التطبيق", "voice.unavailable": "غير متوفر على هذا الجهاز", "note.comingSoon": "نحن نُعدّ حاليًا شرحًا مفصلاً لهذه الفئة.", "modal.close": "إغلاق" },
+  tr: { "tag.example": "Örnek — kurgusal", "cta.learnMore": "Daha fazla bilgi", "cta.waitlist": "Bekleme listesine katıl", "cta.install": "Uygulamayı yükle", "voice.unavailable": "bu cihazda kullanılamıyor", "note.comingSoon": "Bu kategori için ayrıntılı bir açıklama hazırlıyoruz.", "modal.close": "Kapat" },
+  sq: { "tag.example": "Shembull — fiktiv", "cta.learnMore": "Mëso më shumë", "cta.waitlist": "Bashkohu me listën e pritjes", "cta.install": "Instaloje aplikacionin", "voice.unavailable": "nuk ofrohet në këtë pajisje", "note.comingSoon": "Jemi duke përgatitur një shpjegim të detajuar për këtë kategori.", "modal.close": "Mbyll" },
 };
 
 const SPEECH_LANGS = [
@@ -242,8 +242,26 @@ function openModal(catId, triggerEl) {
   if (!speakRow.hidden) buildSpeakRow(speakRow, cat);
 
   const cta = document.getElementById("modalCta");
-  if (cat.cta) { cta.href = cat.cta; cta.textContent = ct("cta.learnMore"); }
-  else { cta.href = "#waitlist"; cta.textContent = ct("cta.waitlist"); }
+  if (cat.cta) {
+    cta.href = cat.cta;
+    cta.textContent = ct("cta.learnMore");
+    cta.removeAttribute("target");
+    cta.removeAttribute("rel");
+  } else if (window.BRIEFAI_LAUNCHED) {
+    // Kategorien ohne eigene Ratgeberseite (Schule, Gericht) hatten vor dem
+    // Launch nur die Warteliste als Ziel. #waitlist existiert nach dem Launch
+    // nicht mehr (launch-toggle.js entfernt den Abschnitt) - ohne diesen Zweig
+    // waere das ein toter Anker, sichtbar erst beim Klick.
+    cta.href = window.BRIEFAI_PLAY_STORE_URL || "https://play.google.com/store/apps/details?id=com.briefai.app";
+    cta.textContent = ct("cta.install");
+    cta.setAttribute("target", "_blank");
+    cta.setAttribute("rel", "noopener");
+  } else {
+    cta.href = "#waitlist";
+    cta.textContent = ct("cta.waitlist");
+    cta.removeAttribute("target");
+    cta.removeAttribute("rel");
+  }
 
   document.getElementById("modalBackdrop").dataset.open = "true";
   document.getElementById("modalClose").focus();

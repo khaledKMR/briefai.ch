@@ -436,7 +436,7 @@ html[dir="rtl"] .org-tile { text-align: right; }
         <div class="step-num">Étape 02</div>
         <div class="step-icon"><img src="/assets/images/steps/anonymisierung.webp" alt="" loading="lazy"></div>
         <h3>Anonymisation automatique</h3>
-        <p>Les numéros AVS, IBAN et de téléphone sont automatiquement masqués avant tout transfert — seul un texte anonymisé quitte votre appareil.</p>
+        <p>Les numéros AVS, IBAN et de téléphone sont automatiquement masqués avant tout transfert. Les noms et autres informations peuvent subsister dans le texte. Le texte traité est ensuite transmis via Cloudflare à notre partenaire IA, Anthropic.</p>
       </div>
       <div class="step">
         <div class="step-num">Étape 03</div>
@@ -542,8 +542,8 @@ html[dir="rtl"] .org-tile { text-align: right; }
         <p class="section-sub">BriefAI a été conçu dès le départ pour protéger votre vie privée. Pas de compte, pas de suivi, aucune conservation de données.</p>
         <div class="privacy-points">
           <div class="privacy-point"><div class="privacy-check">✓</div><div><h5>Reconnaissance de texte locale (OCR)</h5><p>Les photos sont traitées sur votre appareil. Aucune image ne quitte votre téléphone.</p></div></div>
-          <div class="privacy-point"><div class="privacy-check">✓</div><div><h5>Anonymisation automatique</h5><p>Les numéros AVS, IBAN et de téléphone sont masqués localement avant la transmission du texte.</p></div></div>
-          <div class="privacy-point"><div class="privacy-check">✓</div><div><h5>Aucune conservation de données</h5><p>Le contenu des courriers n'est jamais stocké sur des serveurs. Vous seul voyez vos analyses.</p></div></div>
+          <div class="privacy-point"><div class="privacy-check">✓</div><div><h5>Anonymisation automatique</h5><p>Les numéros AVS, IBAN et de téléphone sont masqués localement avant la transmission du texte. Les noms et autres informations peuvent subsister dans le texte.</p></div></div>
+          <div class="privacy-point"><div class="privacy-check">✓</div><div><h5>Aucune conservation de données</h5><p>BriefAI ne stocke pas le contenu des courriers sur ses propres serveurs et ne fait aucun suivi. Notre partenaire IA Anthropic supprime les requêtes au plus tard après 30 jours, selon sa propre politique.</p></div></div>
           <div class="privacy-point"><div class="privacy-check">✓</div><div><h5>Conforme au RGPD et à la LPD suisse</h5><p>Entièrement conforme au RGPD européen et à la loi suisse sur la protection des données.</p></div></div>
         </div>
       </div>
@@ -554,7 +554,7 @@ html[dir="rtl"] .org-tile { text-align: right; }
           <div class="flow-step"><div class="flow-icon"><img src="/assets/images/flow/ocr.webp" alt="" loading="lazy"></div><div class="flow-text"><h6>Reconnaissance de texte (OCR)</h6><p>ML Kit s'exécute sur l'appareil</p></div><span class="flow-badge badge-local">Local</span></div>
           <div class="flow-step"><div class="flow-icon"><img src="/assets/images/flow/anonymisierung.webp" alt="" loading="lazy"></div><div class="flow-text"><h6>Anonymisation</h6><p>AVS, IBAN, téléphone masqués</p></div><span class="flow-badge badge-local">Local</span></div>
           <div class="flow-step"><div class="flow-icon"><img src="/assets/images/flow/ki.webp" alt="" loading="lazy"></div><div class="flow-text"><h6>Texte anonymisé → IA</h6><p>Chiffré via Cloudflare</p></div><span class="flow-badge badge-enc">Chiffré</span></div>
-          <div class="flow-step"><div class="flow-icon"><img src="/assets/images/flow/keine-speicherung.webp" alt="" loading="lazy"></div><div class="flow-text"><h6>Aucun stockage</h6><p>Pas de journalisation, pas de suivi</p></div><span class="flow-badge badge-no">Jamais</span></div>
+          <div class="flow-step"><div class="flow-icon"><img src="/assets/images/flow/keine-speicherung.webp" alt="" loading="lazy"></div><div class="flow-text"><h6>Aucun stockage</h6><p>Aucun suivi chez nous. Anthropic : 30 jours max.</p></div><span class="flow-badge badge-no">Jamais</span></div>
         </div>
       </div>
     </div>

@@ -436,7 +436,7 @@ html[dir="rtl"] .org-tile { text-align: right; }
         <div class="step-num">الخطوة 02</div>
         <div class="step-icon"><img src="/assets/images/steps/anonymisierung.webp" alt="" loading="lazy"></div>
         <h3>إخفاء الهوية تلقائيًا</h3>
-        <p>يتم استبدال أرقام التأمين الشيخوخي وأرقام الآيبان وأرقام الهاتف تلقائيًا قبل أي إرسال — لا يغادر جهازك سوى نص مجهول الهوية.</p>
+        <p>يتم استبدال أرقام التأمين الشيخوخي وأرقام الآيبان وأرقام الهاتف تلقائيًا قبل أي إرسال. قد تبقى الأسماء وبيانات أخرى في النص. يُرسل النص المُعالَج بعد ذلك عبر Cloudflare إلى شريكنا في الذكاء الاصطناعي، Anthropic.</p>
       </div>
       <div class="step">
         <div class="step-num">الخطوة 03</div>
@@ -542,8 +542,8 @@ html[dir="rtl"] .org-tile { text-align: right; }
         <p class="section-sub">تم تصميم BriefAI منذ البداية مع مراعاة الخصوصية. لا حساب، لا تتبع، لا تخزين للبيانات.</p>
         <div class="privacy-points">
           <div class="privacy-point"><div class="privacy-check">✓</div><div><h5>التعرف على النصوص محليًا (OCR)</h5><p>تتم معالجة الصور على جهازك. لا تغادر أي صورة هاتفك.</p></div></div>
-          <div class="privacy-point"><div class="privacy-check">✓</div><div><h5>إخفاء الهوية تلقائيًا</h5><p>يتم إخفاء أرقام التأمين الشيخوخي والآيبان والهاتف محليًا قبل إرسال النص.</p></div></div>
-          <div class="privacy-point"><div class="privacy-check">✓</div><div><h5>لا تخزين للبيانات</h5><p>لا يتم تخزين محتوى الرسائل على الخوادم أبدًا. أنت فقط من يرى تحليلاتك.</p></div></div>
+          <div class="privacy-point"><div class="privacy-check">✓</div><div><h5>إخفاء الهوية تلقائيًا</h5><p>يتم إخفاء أرقام التأمين الشيخوخي والآيبان والهاتف محليًا قبل إرسال النص. قد تبقى الأسماء وبيانات أخرى في النص.</p></div></div>
+          <div class="privacy-point"><div class="privacy-check">✓</div><div><h5>لا تخزين للبيانات</h5><p>لا تقوم BriefAI بتخزين محتوى الرسائل على خوادمها الخاصة ولا تقوم بأي تتبع. يحذف شريكنا في الذكاء الاصطناعي Anthropic الطلبات في غضون 30 يومًا كحد أقصى، وفقًا لسياسته الخاصة.</p></div></div>
           <div class="privacy-point"><div class="privacy-check">✓</div><div><h5>متوافق مع اللائحة الأوروبية وقانون حماية البيانات السويسري</h5><p>متوافق بالكامل مع اللائحة الأوروبية العامة لحماية البيانات وقانون حماية البيانات السويسري.</p></div></div>
         </div>
       </div>
@@ -554,7 +554,7 @@ html[dir="rtl"] .org-tile { text-align: right; }
           <div class="flow-step"><div class="flow-icon"><img src="/assets/images/flow/ocr.webp" alt="" loading="lazy"></div><div class="flow-text"><h6>التعرف على النص (OCR)</h6><p>تعمل ML Kit على الجهاز</p></div><span class="flow-badge badge-local">محلي</span></div>
           <div class="flow-step"><div class="flow-icon"><img src="/assets/images/flow/anonymisierung.webp" alt="" loading="lazy"></div><div class="flow-text"><h6>إخفاء الهوية</h6><p>إخفاء التأمين الشيخوخي والآيبان والهاتف</p></div><span class="flow-badge badge-local">محلي</span></div>
           <div class="flow-step"><div class="flow-icon"><img src="/assets/images/flow/ki.webp" alt="" loading="lazy"></div><div class="flow-text"><h6>نص مجهول الهوية ← الذكاء الاصطناعي</h6><p>مشفّر عبر Cloudflare</p></div><span class="flow-badge badge-enc">مشفّر</span></div>
-          <div class="flow-step"><div class="flow-icon"><img src="/assets/images/flow/keine-speicherung.webp" alt="" loading="lazy"></div><div class="flow-text"><h6>لا تخزين</h6><p>لا تسجيل، لا تتبع</p></div><span class="flow-badge badge-no">أبدًا</span></div>
+          <div class="flow-step"><div class="flow-icon"><img src="/assets/images/flow/keine-speicherung.webp" alt="" loading="lazy"></div><div class="flow-text"><h6>لا تخزين</h6><p>لا تسجيل من جانبنا. Anthropic: 30 يومًا كحد أقصى.</p></div><span class="flow-badge badge-no">أبدًا</span></div>
         </div>
       </div>
     </div>
